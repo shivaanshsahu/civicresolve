@@ -1,4 +1,13 @@
-# CivicResolve (GOV-01)
+[![LIVE WEBSITE - CLICK HERE](https://img.shields.io/badge/LIVE_WEBSITE-CLICK_HERE_TO_OPEN_APP-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://civicresolve-drab.vercel.app/)
+
+> [!IMPORTANT]
+> ### Round 3 Evaluators — Please Test Directly on the Live Website
+> The backend server, database, and live API keys are hosted in the cloud and are **not** included in this repository, so the project will not run locally out of the box.
+>
+> **Use the live hosted application directly:**
+> 👉 **https://YOUR-VERCEL-URL.vercel.app**
+>
+> # CivicResolve (GOV-01)
 
 Autonomous civic grievance verification and dispute-resolution platform built for **Vercel Free (Hobby)** deployment directly from GitHub.
 
